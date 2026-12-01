@@ -1,0 +1,9 @@
+.venv/
+.env
+data/qdrant_db/
+data/bm25_chunks.json
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.DS_Store
